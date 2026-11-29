@@ -53,6 +53,15 @@
   "lsp": {
     "tailwindcss-language-server": {
       "settings": {
+        "classFunctions": [
+          "clsx",
+          "cva",
+          "cx",
+          "cn",
+          "tw",
+          "twMerge",
+          "tw\\.[a-z-]+",
+        ],
         "includeLanguages": {
           "php": "html",
           "blade": "html",
