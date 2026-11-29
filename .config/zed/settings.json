@@ -54,6 +54,7 @@
     "tailwindcss-language-server": {
       "settings": {
         "classFunctions": [
+          "class",
           "clsx",
           "cva",
           "cx",
