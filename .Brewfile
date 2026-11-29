@@ -110,6 +110,8 @@ brew "shivammathur/php/php", trusted: true
 brew "shivammathur/php/php@8.4", trusted: true
 # Stripe CLI utility
 brew "stripe/stripe-cli/stripe"
+# Tools for building Android applications
+cask "android-studio"
 # Voice and text chat software
 cask "discord"
 # App to build and share containerised applications and microservices
@@ -122,8 +124,6 @@ cask "flutter"
 cask "flyenv"
 # Web browser
 cask "google-chrome"
-# Java IDE by JetBrains
-cask "intellij-idea"
 # Open-source cross-platform alternative to AirDrop
 cask "localsend"
 # Reverse proxy, secure introspectable tunnels to localhost

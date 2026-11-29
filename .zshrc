@@ -55,6 +55,9 @@ export OBJC_DISABLE_INITIALIZE_FORK_SAFETY=YES
 export ANDROID_HOME="$HOME/Library/Android/sdk"
 export PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/emulator:$ANDROID_HOME/platform-tools:$PATH"
 
+# Custom Binaries
+export PATH="$HOME/.local/bin:$PATH"
+
 # Ruby
 export PATH="/usr/local/opt/ruby/bin:/usr/local/lib/ruby/gems/4.0.0/bin:$PATH"
 
