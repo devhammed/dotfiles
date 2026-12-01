@@ -76,3 +76,6 @@ eval "$(starship init zsh)"
 # FlyEnv
 export PATH="/Users/devhammed/Library/FlyEnv/alias:/Users/devhammed/Library/FlyEnv/env/java/bin:/Users/devhammed/Library/FlyEnv/env/java:/Users/devhammed/Library/FlyEnv/env/rustfs:/Users/devhammed/Library/FlyEnv/env/node/bin:/Users/devhammed/Library/FlyEnv/env/frankenphp:/Users/devhammed/Library/FlyEnv/env/node:/Users/devhammed/Library/FlyEnv/env/cloudflared/bin:/Users/devhammed/Library/FlyEnv/env/cloudflared:/Users/devhammed/Library/FlyEnv/env/nginx/bin:/Users/devhammed/Library/FlyEnv/env/php/bin:/Users/devhammed/Library/FlyEnv/env/nginx:/Users/devhammed/Library/FlyEnv/env/php:$PATH"
 export JAVA_HOME="/usr/local/Cellar/openjdk@21/21.0.13.0.2/libexec/openjdk.jdk/Contents/Home"
+
+# Laravel CLI
+. "$HOME/.config/laravel-cli/env.sh"
