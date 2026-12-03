@@ -7,14 +7,6 @@
       "args": ["mcp"],
     },
   },
-  "agent_servers": {
-    "github-copilot-cli": {
-      "default_config_options": {
-        "mode": "https://agentclientprotocol.com/protocol/session-modes#autopilot",
-      },
-      "type": "registry",
-    },
-  },
   "edit_predictions": {
     "provider": "copilot",
   },
@@ -34,6 +26,11 @@
     "dock": "left",
   },
   "agent": {
+    "default_model": {
+      "provider": "copilot_chat",
+      "model": "gpt-4.1",
+      "enable_thinking": false,
+    },
     "play_sound_when_agent_done": "always",
     "tool_permissions": {
       "default": "allow",
