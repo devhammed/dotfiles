@@ -1,4 +1,14 @@
 {
+  "base_keymap": "JetBrains",
+  "ui_font_size": 18,
+  "buffer_font_size": 16,
+  "format_on_save": "on",
+  "cli_default_open_behavior": "existing_window",
+  "theme": {
+    "mode": "system",
+    "light": "Dracula Solid",
+    "dark": "Dracula Solid",
+  },
   "context_servers": {
     "figlens": {
       "enabled": true,
@@ -47,15 +57,6 @@
     },
     "default_profile": "write",
     "dock": "right",
-  },
-  "base_keymap": "JetBrains",
-  "ui_font_size": 18,
-  "buffer_font_size": 16,
-  "format_on_save": "on",
-  "theme": {
-    "mode": "system",
-    "light": "Dracula Solid",
-    "dark": "Dracula Solid",
   },
   "lsp": {
     "tailwindcss-language-server": {
