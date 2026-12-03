@@ -26,10 +26,20 @@
     "dock": "left",
   },
   "agent": {
-    "default_model": {
+    "sandbox_permissions": {
+      "allow_fs_write_all": false,
+      "allow_all_hosts": true,
+    },
+    "commit_message_model": {
       "provider": "copilot_chat",
-      "model": "gpt-4.1",
+      "model": "gpt-6-luna",
       "enable_thinking": false,
+    },
+    "default_model": {
+      "effort": "medium",
+      "provider": "copilot_chat",
+      "model": "gpt-6-luna",
+      "enable_thinking": true,
     },
     "play_sound_when_agent_done": "always",
     "tool_permissions": {
