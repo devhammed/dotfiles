@@ -48,7 +48,7 @@
     "default_model": {
       "effort": "medium",
       "provider": "copilot_chat",
-      "model": "gpt-6-luna",
+      "model": "claude-opus-5.5",
       "enable_thinking": true,
     },
     "play_sound_when_agent_done": "always",
