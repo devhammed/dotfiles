@@ -36,10 +36,10 @@
     "dock": "left",
   },
   "agent": {
-    "sandbox_permissions": {
-      "allow_fs_write_all": false,
-      "allow_all_hosts": true,
-    },
+    "dock": "right",
+    "default_profile": "write",
+    "play_sound_when_agent_done": "always",
+    "commit_message_instructions": "Use the Conventional Commits format: <type>(<scope>): <description>.",
     "commit_message_model": {
       "provider": "copilot_chat",
       "model": "gpt-6-luna",
@@ -48,15 +48,12 @@
     "default_model": {
       "effort": "medium",
       "provider": "copilot_chat",
-      "model": "claude-opus-5.5",
+      "model": "gpt-6-luna",
       "enable_thinking": true,
     },
-    "play_sound_when_agent_done": "always",
     "tool_permissions": {
       "default": "allow",
     },
-    "default_profile": "write",
-    "dock": "right",
   },
   "lsp": {
     "tailwindcss-language-server": {
