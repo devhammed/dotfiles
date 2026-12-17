@@ -48,11 +48,15 @@
     "default_model": {
       "effort": "medium",
       "provider": "copilot_chat",
-      "model": "gpt-6-luna",
+      "model": "gpt-6.2-sol",
       "enable_thinking": true,
     },
     "tool_permissions": {
       "default": "allow",
+    },
+    "sandbox_permissions": {
+      "allow_all_hosts": true,
+      "allow_fs_write_all": true,
     },
   },
   "lsp": {
