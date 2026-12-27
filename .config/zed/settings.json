@@ -46,7 +46,7 @@
       "enable_thinking": false,
     },
     "default_model": {
-      "effort": "medium",
+      "effort": "high",
       "provider": "copilot_chat",
       "model": "gpt-6.2-sol",
       "enable_thinking": true,
@@ -55,8 +55,8 @@
       "default": "allow",
     },
     "sandbox_permissions": {
-      "allow_all_hosts": true,
-      "allow_fs_write_all": true,
+      "write_paths": ["/Users/devhammed/Projects"],
+      "network_hosts": ["*"],
     },
   },
   "lsp": {
