@@ -46,7 +46,7 @@
       "enable_thinking": false,
     },
     "default_model": {
-      "effort": "high",
+      "effort": "medium",
       "provider": "copilot_chat",
       "model": "gpt-6.2-sol",
       "enable_thinking": true,
