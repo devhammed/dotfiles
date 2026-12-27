@@ -44,19 +44,19 @@
       "provider": "copilot_chat",
       "model": "gpt-6-luna",
       "enable_thinking": false,
+      "effort": "low",
     },
     "default_model": {
-      "effort": "medium",
       "provider": "copilot_chat",
       "model": "gpt-6.2-sol",
       "enable_thinking": true,
+      "effort": "medium",
     },
     "tool_permissions": {
       "default": "allow",
     },
     "sandbox_permissions": {
-      "write_paths": ["/Users/devhammed/Projects"],
-      "network_hosts": ["*"],
+      "allow_unsandboxed": true,
     },
   },
   "lsp": {
